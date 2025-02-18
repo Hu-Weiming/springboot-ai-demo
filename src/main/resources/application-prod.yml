@@ -1,0 +1,13 @@
+spring:
+  ai:
+    openai:
+      chat:
+        options:
+          model: gpt-4o
+          temperature: 0.3
+          max-tokens: 4096
+
+logging:
+  level:
+    com.example: INFO
+    org.springframework.ai: WARN
